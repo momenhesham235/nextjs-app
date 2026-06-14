@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+:root {
+  --bg-color: #ffffff;
+}
+
+body {
+  background: var(--bg-color);
+}
+
+
